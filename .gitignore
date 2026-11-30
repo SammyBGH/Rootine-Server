@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+Client/.env
+Client/.env.*
+!Client/.env.example
+Server/.env
+Server/.env.*
+!Server/.env.example
+uploads/
